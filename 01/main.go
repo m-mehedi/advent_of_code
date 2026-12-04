@@ -24,12 +24,16 @@ func main() {
 	for scanner.Scan() {
 		text := scanner.Text()
 
-		_, exist := ids_map[text]
-		if exist {
-			ids_map[text]++
-		} else {
-			ids_map[text] = 0
-		}
+		// _, exist := ids_map[text]
+		// if exist {
+		// 	ids_map[text]++
+		// } else {
+		// 	ids_map[text] = 0
+		// }
+
+		// this can be simplified as go initialized maps with 0
+		ids_map[text]++
+
 	}
 
 	if err := scanner.Err(); err != nil {
