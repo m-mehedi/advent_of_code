@@ -8,7 +8,7 @@ Umm I am thinking of using go but I also thinking why not python. I just started
 
 ## ToDo
 
-- Study the `02/suggestions.md` file and improve my final solution (answer: 3368)
+- Study the `02/suggestions.md` file and improve my final solution (answer: 3368) - DONE
 
 ## cheatsheet
 
