@@ -10,6 +10,6 @@ Umm I am thinking of using go but I also thinking why not python. I just started
 
 ## cheatsheet
 
-`git restore` -> undo the file
-`go get` -> packages for project
-`go install` -> tool for the system
+- `git restore` -> undo the file
+- `go get` -> packages for project
+- `go install` -> tool for the system
